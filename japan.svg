@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Japan Nation Core">
+  <defs><clipPath id="face"><circle cx="64" cy="64" r="45"/></clipPath></defs>
+  <circle cx="64" cy="64" r="64" fill="#17131f"/>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#473a53" stroke-width="2"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#ffacb9" stroke-width="3" stroke-dasharray="88 23 42 23" transform="rotate(-36 64 64)"/>
+  <circle cx="64" cy="64" r="49" fill="#211c28" stroke="#736583" stroke-width="1.5"/>
+  <g clip-path="url(#face)"><path fill="#f4f0ef" d="M19 19h90v90H19z"/><circle cx="64" cy="64" r="22" fill="#bc4058"/></g>
+  <circle cx="64" cy="64" r="45" fill="none" stroke="#ffacb9" stroke-width="1.5"/>
+  <path d="M29 23a54 54 0 0 1 26-12" fill="none" stroke="#f9f3ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <path d="m108 88 3 3-3 3-3-3z" fill="#ffacb9"/>
+  <circle cx="20" cy="91" r="2" fill="#ffacb9"/>
+</svg>

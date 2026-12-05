@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+ <defs>
+  <radialGradient id="core"><stop stop-color="#fcf6ff"/><stop offset=".32" stop-color="#ffe49c"/><stop offset="1" stop-color="#211333"/></radialGradient>
+  <linearGradient id="armor" x2="1" y2="1"><stop stop-color="#ffe49c"/><stop offset=".5" stop-color="#ff80cb"/><stop offset="1" stop-color="#45235f"/></linearGradient>
+ </defs>
+ <circle cx="64" cy="64" r="56" fill="#271735" stroke="#e9b96d" stroke-width="3"/>
+ <path d="M64 4 73 28 97 14 94 39 120 39 105 62 124 80 99 88 99 115 76 102 64 125 52 102 28 115 29 88 4 80 23 62 8 39 34 39 31 14 55 28Z" fill="url(#armor)"/>
+ <circle cx="64" cy="64" r="37" fill="#351943" stroke="#fff1c4" stroke-width="2"/>
+ <path d="m39 55 6-22 19 17 19-17 6 22-8 13H47Z" fill="url(#armor)" stroke="#fff2c9" stroke-width="2"/>
+ <circle cx="64" cy="71" r="17" fill="url(#core)"/><path d="m64 54 5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#fff9da"/>
+ <path d="M44 96q20 12 40 0" fill="none" stroke="#f5c573" stroke-width="4"/>
+</svg>

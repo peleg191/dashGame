@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Philippines Nation Core">
+  <defs><clipPath id="face"><circle cx="64" cy="64" r="45"/></clipPath></defs>
+  <circle cx="64" cy="64" r="64" fill="#17131f"/>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#473a53" stroke-width="2"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#ffcd79" stroke-width="3" stroke-dasharray="88 23 42 23" transform="rotate(-36 64 64)"/>
+  <circle cx="64" cy="64" r="49" fill="#211c28" stroke="#736583" stroke-width="1.5"/>
+  <g clip-path="url(#face)"><path fill="#244b99" d="M19 19h90v45H19z"/><path fill="#bc4058" d="M19 64h90v45H19z"/><path fill="#f4f0ef" d="M19 19 69 64 19 109z"/><g stroke="#f7ce58" stroke-width="2.5"><path d="M40 51v26" transform="rotate(0 40 64)"/><path d="M40 51v26" transform="rotate(45 40 64)"/><path d="M40 51v26" transform="rotate(90 40 64)"/><path d="M40 51v26" transform="rotate(135 40 64)"/><path d="M40 51v26" transform="rotate(180 40 64)"/><path d="M40 51v26" transform="rotate(225 40 64)"/><path d="M40 51v26" transform="rotate(270 40 64)"/><path d="M40 51v26" transform="rotate(315 40 64)"/></g><circle cx="40" cy="64" r="7" fill="#f7ce58"/><polygon fill="#f7ce58" points="28,34 28.94045640366796,36.70557280900008 31.804226065180615,36.763932022500214 29.521690426072247,38.494427190999915 30.351141009169893,41.236067977499786 28,39.6 25.648858990830107,41.236067977499786 26.478309573927753,38.494427190999915 24.195773934819385,36.76393202250021 27.05954359633204,36.70557280900008"/><polygon fill="#f7ce58" points="28,86 28.94045640366796,88.70557280900009 31.804226065180615,88.76393202250021 29.521690426072247,90.49442719099991 30.351141009169893,93.23606797749979 28,91.6 25.648858990830107,93.23606797749979 26.478309573927753,90.49442719099991 24.195773934819385,88.76393202250021 27.05954359633204,88.70557280900009"/><polygon fill="#f7ce58" points="57,60 57.94045640366796,62.70557280900008 60.804226065180615,62.763932022500214 58.52169042607225,64.49442719099991 59.35114100916989,67.23606797749979 57,65.6 54.64885899083011,67.23606797749979 55.47830957392775,64.49442719099991 53.195773934819385,62.76393202250021 56.05954359633204,62.70557280900008"/></g>
+  <circle cx="64" cy="64" r="45" fill="none" stroke="#ffcd79" stroke-width="1.5"/>
+  <path d="M29 23a54 54 0 0 1 26-12" fill="none" stroke="#f9f3ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <path d="m108 88 3 3-3 3-3-3z" fill="#ffcd79"/>
+  <circle cx="20" cy="91" r="2" fill="#ffcd79"/>
+</svg>
