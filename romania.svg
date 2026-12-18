@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Romania Nation Core">
+  <defs><clipPath id="face"><circle cx="64" cy="64" r="45"/></clipPath></defs>
+  <circle cx="64" cy="64" r="64" fill="#17131f"/>
+  <circle cx="64" cy="64" r="59" fill="none" stroke="#473a53" stroke-width="2"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#ffdc7b" stroke-width="3" stroke-dasharray="88 23 42 23" transform="rotate(-36 64 64)"/>
+  <circle cx="64" cy="64" r="49" fill="#211c28" stroke="#736583" stroke-width="1.5"/>
+  <g clip-path="url(#face)"><svg x="19" y="19" width="90" height="90" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" id="flag-icons-ro">
+  <g fill-rule="evenodd" stroke-width="1pt">
+    <path fill="#002b7f" d="M0 0h170.7v512H0z"/>
+    <path fill="#fcd116" d="M170.7 0h170.6v512H170.7z"/>
+    <path fill="#ce1126" d="M341.3 0H512v512H341.3z"/>
+  </g>
+</svg>
+</g>
+  <circle cx="64" cy="64" r="45" fill="none" stroke="#ffdc7b" stroke-width="1.5"/>
+  <path d="M29 23a54 54 0 0 1 26-12" fill="none" stroke="#f9f3ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <path d="m108 88 3 3-3 3-3-3z" fill="#ffdc7b"/>
+  <circle cx="20" cy="91" r="2" fill="#ffdc7b"/>
+</svg>

@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
-  <circle cx="60" cy="60" r="60" fill="#e9f0fa"/>
-  <circle cx="60" cy="60" r="54" fill="none" stroke="#7384a4" stroke-width="2.5" opacity=".7"/>
-  <ellipse cx="60" cy="60" rx="45" ry="22" transform="rotate(-32 60 60)" fill="none" stroke="#7384a4" stroke-width="3.5"/>
-  <circle cx="60" cy="60" r="10" fill="#ffffff"/>
-  <circle cx="22" cy="77" r="5" fill="#ffffff" stroke="#e9f0fa" stroke-width="2"/>
-  <path d="m89 27 2.2 5.8L97 35l-5.8 2.2L89 43l-2.2-5.8L81 35l5.8-2.2z" fill="#875bc5" stroke="#e9f0fa" stroke-width="1.5" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Halo starter core"><defs><radialGradient id="core" cx="35%" cy="30%" r="85%"><stop stop-color="#f5fbff"/><stop offset=".55" stop-color="#cbd9eb"/><stop offset="1" stop-color="#cbd9eb"/></radialGradient></defs><circle cx="64" cy="64" r="60" fill="#1b1729"/><circle cx="64" cy="64" r="34" fill="none" stroke="#cbd9eb" stroke-width="12"/><circle cx="64" cy="64" r="12" fill="#f5fbff"/></svg>

@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
-  <circle cx="60" cy="60" r="60" fill="#bb2769"/>
-  <circle cx="60" cy="60" r="54" fill="none" stroke="#ffabcf" stroke-width="2.5" opacity=".7"/>
-  <ellipse cx="60" cy="60" rx="45" ry="22" transform="rotate(-32 60 60)" fill="none" stroke="#ffabcf" stroke-width="3.5"/>
-  <circle cx="60" cy="60" r="10" fill="#ffd8ec"/>
-  <circle cx="22" cy="77" r="5" fill="#ffd8ec" stroke="#bb2769" stroke-width="2"/>
-  <path d="m89 27 2.2 5.8L97 35l-5.8 2.2L89 43l-2.2-5.8L81 35l5.8-2.2z" fill="#ffd39e" stroke="#bb2769" stroke-width="1.5" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Pearl starter core"><defs><radialGradient id="core" cx="35%" cy="30%" r="85%"><stop stop-color="#ffd4e9"/><stop offset=".55" stop-color="#e884b9"/><stop offset="1" stop-color="#e884b9"/></radialGradient></defs><circle cx="64" cy="64" r="60" fill="#1b1729"/><path d="M34 32Q64 12 94 32M34 96Q64 116 94 96" fill="none" stroke="#e884b9" stroke-width="7" stroke-linecap="round"/><circle cx="64" cy="64" r="29" fill="url(#core)"/></svg>

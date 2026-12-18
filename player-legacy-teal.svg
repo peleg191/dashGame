@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
-  <circle cx="60" cy="60" r="60" fill="#147b70"/>
-  <circle cx="60" cy="60" r="54" fill="none" stroke="#92ebd0" stroke-width="2.5" opacity=".7"/>
-  <ellipse cx="60" cy="60" rx="45" ry="22" transform="rotate(-32 60 60)" fill="none" stroke="#92ebd0" stroke-width="3.5"/>
-  <circle cx="60" cy="60" r="10" fill="#d2fff0"/>
-  <circle cx="22" cy="77" r="5" fill="#d2fff0" stroke="#147b70" stroke-width="2"/>
-  <path d="m89 27 2.2 5.8L97 35l-5.8 2.2L89 43l-2.2-5.8L81 35l5.8-2.2z" fill="#ffe292" stroke="#147b70" stroke-width="1.5" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Relay starter core"><defs><radialGradient id="core" cx="35%" cy="30%" r="85%"><stop stop-color="#bcf5e4"/><stop offset=".55" stop-color="#48c7a8"/><stop offset="1" stop-color="#48c7a8"/></radialGradient></defs><circle cx="64" cy="64" r="60" fill="#1b1729"/><circle cx="64" cy="64" r="33" fill="#48c7a8"/><path d="M23 64H105" stroke="#bcf5e4" stroke-width="6" stroke-linecap="round"/><rect x="54" y="43" width="20" height="42" rx="10" fill="#173b34"/><rect x="60" y="50" width="8" height="28" rx="4" fill="#bcf5e4"/></svg>
