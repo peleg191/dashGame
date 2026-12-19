@@ -1,0 +1,1 @@
+function e(t,s,i,o){if(s==="/mission-prism-core.svg"||s==="/mission-star-crown.svg")t.setAngle(i*.045);else if(s==="/mission-ghost-shell.svg"){const a=Math.pow(Math.max(0,Math.cos(i*.005)),8);t.setDisplaySize(o*(1+.08*a),o*(1+.08*a))}}export{e as a};

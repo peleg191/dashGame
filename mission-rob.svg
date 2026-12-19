@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <style>
+    #winkFace, #sleepFace, #loveFace, #starFace, #thinkFace, #coolFace { display:none }
+    #sleep:target ~ #eyes, #wink:target ~ #eyes, #love:target ~ #eyes, #excited:target ~ #eyes,
+    #think:target ~ #eyes, #cool:target ~ #eyes, #sleep:target ~ #smile { display:none }
+    #sleep:target ~ #sleepFace, #wink:target ~ #winkFace, #love:target ~ #loveFace,
+    #excited:target ~ #starFace, #think:target ~ #thinkFace, #cool:target ~ #coolFace { display:inline }
+    #joy, #gasp { display:none }
+    #happy:target ~ #eyes, #alert:target ~ #smile { display:none }
+    #happy:target ~ #joy, #alert:target ~ #gasp { display:inline }
+    @media (prefers-reduced-motion:no-preference) {
+      :target ~ #eyes { transform-origin:64px 68px; animation:blink 4.2s infinite }
+      :target ~ #antenna { animation:glow 1.8s ease-in-out infinite alternate }
+      @keyframes blink { 0%, 88%, 96%, 100% { transform:scaleY(1) } 92% { transform:scaleY(.08) } }
+      @keyframes glow { to { fill:#fff3a6 } }
+    }
+  </style>
+  <g id="guide"/><g id="happy"/><g id="alert"/>
+  <g id="wink"/><g id="love"/><g id="excited"/><g id="sleep"/><g id="think"/><g id="cool"/>
+  <defs>
+    <linearGradient id="shell" x2=".32" y2="1">
+      <stop stop-color="white"/><stop offset=".54" stop-color="#e9f7ff"/><stop offset=".83" stop-color="#b5c8ff"/><stop offset="1" stop-color="#6261ab"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#414e88"/><stop offset=".48" stop-color="#121938"/><stop offset="1" stop-color="#0a0b24"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#fff4a7"/><stop offset=".52" stop-color="#ffb335"/><stop offset="1" stop-color="#fe5e3c"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#6dffff" stop-opacity=".9"/><stop offset="1" stop-color="#35cbff" stop-opacity="0"/></radialGradient>
+    <g id="pod" stroke="#211945" stroke-width="3">
+      <rect x="3" y="49" width="23" height="40" rx="11" fill="url(#gold)"/>
+      <path d="M7 60v13" stroke="#fffcbb" stroke-linecap="round"/>
+    </g>
+    <g id="eye">
+      <circle r="18" fill="url(#light)"/>
+      <rect x="-6" y="-11" width="12" height="22" rx="6" fill="#57fff9"/>
+      <circle cx="-1" cy="-6" r="3.5" fill="white"/>
+    </g>
+  </defs>
+  <path d="M64 32L76 13" stroke="#34365f" stroke-width="7"/>
+  <circle id="antenna" cx="78" cy="12" r="9" fill="url(#gold)" stroke="#372354" stroke-width="3"/>
+  <circle cx="76" cy="9" r="3" fill="#fff"/>
+  <use href="#pod"/><use href="#pod" transform="translate(128) scale(-1 1)"/>
+  <path d="M64 22C29 22 12 38 12 68c0 31 17 48 52 48s52-17 52-48C116 38 99 22 64 22Z" fill="url(#shell)" stroke="#282054" stroke-width="4"/>
+  <path d="M23 49Q33 26 68 28" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <path d="M64 40C32 40 22 49 22 70c0 19 13 28 42 28s42-9 42-28c0-21-10-30-42-30Z" fill="url(#glass)" stroke="#7476b3" stroke-width="3"/>
+  <path d="M30 59Q37 43 78 46Q39 49 30 66Z" fill="#9aeaff" opacity=".43"/>
+  <g id="eyes"><use href="#eye" x="45" y="68"/><use href="#eye" x="83" y="68"/></g>
+  <g id="winkFace"><use href="#eye" x="45" y="68"/><path d="M90 62L76 68L90 72" fill="none" stroke="#69fffa" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="sleepFace" fill="none" stroke="#89baff" stroke-width="5" stroke-linecap="round"><path d="M36 68q9 10 18 0M74 68q9 10 18 0M61 83h6"/></g>
+  <g id="thinkFace"><use href="#eye" x="49" y="64"/><use href="#eye" x="87" y="64"/><path d="M75 52l14-3" stroke="#8effff" stroke-width="3" stroke-linecap="round"/></g>
+  <g id="loveFace" fill="#ff779c"><path id="heart" d="M45 78L34 67C27 57 41 51 45 60C50 51 63 57 56 67Z"/><use href="#heart" x="38"/></g>
+  <g id="starFace" fill="#ffe17e"><path id="star" d="M45 52L49 63L60 66L49 70L45 80L41 70L30 66L41 63Z"/><use href="#star" x="38"/></g>
+  <g id="coolFace" stroke="#73fff6" stroke-width="3"><path d="M30 60H98L93 73Q80 83 72 71L68 64H60L56 71Q46 83 35 73Z" fill="#090a23"/><path d="M38 70l7-7m31 7 7-7"/></g>
+  <path id="joy" d="M36 70Q45 52 54 70M74 70Q83 52 92 70" stroke="#69fffa" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path id="smile" d="M57 81Q64 89 71 81" stroke="#9cffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse id="gasp" cx="64" cy="82" rx="5" ry="6" fill="#92ffff"/>
+  <path d="M31 81h6m54 0h6" stroke="#ff827e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 105h18" stroke="#414378" stroke-width="5" stroke-linecap="round"/>
+  <path d="M60 105h8" stroke="#65ffef" stroke-width="3" stroke-linecap="round"/>
+  <path d="M95 25l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#fff8b5" stroke="#ffb33c" stroke-width="2"/>
+</svg>

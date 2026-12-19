@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+ <defs>
+  <linearGradient id="wing" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".45" stop-color="#7cecff"/><stop offset=".48" stop-color="#1884be"/><stop offset="1" stop-color="#132653"/></linearGradient>
+  <radialGradient id="ocean" cx=".33" cy=".28" r=".76"><stop stop-color="#8dfaff"/><stop offset=".5" stop-color="#1e9ef9"/><stop offset="1" stop-color="#102882"/></radialGradient>
+  <g id="fin" stroke-linejoin="round">
+   <path d="M45 41L21 27 6 103l40-15 5-24z" fill="url(#wing)" stroke="#ccffff" stroke-width="3"/>
+   <path d="M37 60L19 87l15-6 5-13" fill="#10345a" stroke="#17ffbe" stroke-width="3"/>
+   <path d="M24 33l-9 43 14-26z" fill="#fff"/>
+  </g>
+ </defs>
+ <use href="#fin"/><use href="#fin" transform="translate(128 0) scale(-1 1)"/>
+ <path d="M64 125L49 92h30z" fill="#11e6bf"/><path d="M64 115l-7-20h14z" fill="white"/>
+ <path d="M64 4Q29 45 44 98h40Q99 45 64 4Z" fill="url(#wing)" stroke="#e1ffff" stroke-width="3"/>
+ <circle cx="64" cy="62" r="32" fill="#0a2545" stroke="#78ffdf" stroke-width="3"/>
+ <circle cx="64" cy="62" r="26" fill="url(#ocean)"/>
+ <path fill="#72ffae" d="M41 52l10-12 11 2 3 8-9 2-6 8 4 6-10-6ZM54 65l9 1 8 6-12 13 1-9ZM70 43l8-2 10 13-11-2-6 5 10 2 4 9-8 10-3-10-7-4 4-11Z"/>
+ <ellipse cx="64" cy="62" rx="45" ry="11" transform="rotate(-24 64 62)" stroke="#fff3ac" fill="none" stroke-width="3"/>
+ <circle cx="101" cy="42" r="5" fill="#fff7b2"/>
+</svg>
